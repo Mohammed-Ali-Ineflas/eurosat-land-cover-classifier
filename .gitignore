@@ -1,0 +1,9 @@
+# Virtual environment
+venv/
+
+# Heavy datasets (keep local only)
+data/
+
+# Python cache
+__pycache__/
+*.py[cod]
